@@ -5,5 +5,4 @@ scikit-learn>=1.3
 xgboost>=2.0
 matplotlib>=3.7
 pytest>=7.0
-# Optional, only for the CTGAN option (slower, heavier install):
 sdv>=1.4
